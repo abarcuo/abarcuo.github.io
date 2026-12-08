@@ -1,7 +1,7 @@
 ---
 title: "Mi problema con Kant y Hume"
 date: 2026-12-08
-categories: [Filosfía]
+categories: [Filosofía]
 tags: [Filosofía, Kant, Hume]
 ---
 <figure>
